@@ -1,0 +1,17 @@
+---
+# defaults file for roles/rollac-svc
+fw_svcs:
+  - http
+  - https
+
+svcs:
+  - httpd
+
+files:
+  - /etc/httpd/conf.d/vhost.conf
+  - /var/www/vhosts
+
+pkgs:
+  - httpd
+  - mod_ssl
+  - firewalld
